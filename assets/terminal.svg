@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="260" viewBox="0 0 820 260">
+  <style>
+    .bg{fill:#0d1117}
+    .bar{fill:#161b22}
+    .t{font:15px 'Consolas','Courier New',monospace;fill:#c9d1d9}
+    .p{fill:#7ee787}.k{fill:#79c0ff}.s{fill:#ffa657}.c{fill:#8b949e}
+    .line{opacity:0;animation:show .01s forwards}
+    .l1{animation-delay:.4s}.l2{animation-delay:1.4s}.l3{animation-delay:2.2s}
+    .l4{animation-delay:3.2s}.l5{animation-delay:4.0s}.l6{animation-delay:4.8s}.l7{animation-delay:5.6s}
+    .reveal{clip-path:inset(0 100% 0 0);animation:type .9s steps(30) forwards}
+    .r1{animation-delay:.4s}.r3{animation-delay:2.2s}.r5{animation-delay:4.0s}
+    .cur{fill:#c9d1d9;animation:blink 1s steps(1) infinite}
+    @keyframes show{to{opacity:1}}
+    @keyframes type{to{clip-path:inset(0 0 0 0)}}
+    @keyframes blink{50%{opacity:0}}
+  </style>
+  <rect class="bg" width="820" height="260" rx="12"/>
+  <rect class="bar" width="820" height="34" rx="12"/>
+  <rect class="bar" y="20" width="820" height="14"/>
+  <circle cx="22" cy="17" r="6" fill="#ff5f56"/><circle cx="42" cy="17" r="6" fill="#ffbd2e"/><circle cx="62" cy="17" r="6" fill="#27c93f"/>
+  <text x="410" y="22" text-anchor="middle" class="t c" style="font-size:13px">aykut@github: ~</text>
+
+  <g class="line l1"><text x="24" y="66" class="t reveal r1"><tspan class="p">➜</tspan> <tspan class="k">~</tspan> whoami</text></g>
+  <g class="line l2"><text x="24" y="92" class="t">Aykut Eren — software developer building handy desktop tools</text></g>
+  <g class="line l3"><text x="24" y="124" class="t reveal r3"><tspan class="p">➜</tspan> <tspan class="k">~</tspan> cat stack.txt</text></g>
+  <g class="line l4"><text x="24" y="150" class="t"><tspan class="s">C#</tspan> · <tspan class="s">Java</tspan> · <tspan class="s">Vue</tspan> · <tspan class="s">Spring</tspan> · <tspan class="s">.NET</tspan></text></g>
+  <g class="line l5"><text x="24" y="182" class="t reveal r5"><tspan class="p">➜</tspan> <tspan class="k">~</tspan> ls ~/apps</text></g>
+  <g class="line l6"><text x="24" y="208" class="t">HyperPaste/  HyperText/  HyperShot/  HyperNote/  <tspan class="c"># free, no ads, private</tspan></text></g>
+  <g class="line l7"><text x="24" y="240" class="t"><tspan class="p">➜</tspan> <tspan class="k">~</tspan> <tspan class="cur">█</tspan></text></g>
+</svg>
